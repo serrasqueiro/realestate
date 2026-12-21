@@ -3,10 +3,10 @@
 	url = git@github.com:Trisconta/jdb.git
 [submodule "rsamples"]
 	path = rsamples
-	url = ../rsamples.git
+	url = ../rsamples
 [submodule "sources/unidecode"]
 	path = sources/unidecode
 	url = git@github.com:Trisconta/unidecode.git
 [submodule "sources/private/contactos"]
 	path = sources/private/contactos
-	url = ../contactos.git
+	url = ../contactos
