@@ -1,12 +1,22 @@
-[submodule "sources/jdb"]
-	path = sources/jdb
-	url = git@github.com:Trisconta/jdb.git
 [submodule "rsamples"]
 	path = rsamples
 	url = ../rsamples
-[submodule "sources/unidecode"]
-	path = sources/unidecode
-	url = git@github.com:Trisconta/unidecode.git
+	role = required
+	description = Main realestate sample
 [submodule "sources/private/contactos"]
 	path = sources/private/contactos
 	url = ../contactos
+	role = required
+	description = People contacts
+[submodule "sources/jdb"]
+	path = sources/jdb
+	url = git@github.com:Trisconta/jdb.git
+	update = none
+	role = optional
+	description = Only for verifying specific JDB database(s)
+[submodule "sources/unidecode"]
+	path = sources/unidecode
+	url = git@github.com:Trisconta/unidecode.git
+	update = none
+	role = optional
+	description = Only required by JDB runs
